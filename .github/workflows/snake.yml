@@ -1,0 +1,29 @@
+# 贡献贪吃蛇动画生成器
+# 用法：把本文件放到 xpsmsn/xpsmsn 仓库的 .github/workflows/snake.yml
+# 首次手动运行一次（Actions → Generate snake → Run workflow），
+# 之后每天自动刷新，产物推到 output 分支，主页 README 直接引用。
+name: Generate snake
+
+on:
+  schedule:
+    - cron: "0 16 * * *"   # 每天北京时间 0 点
+  workflow_dispatch:
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: xpsmsn
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
