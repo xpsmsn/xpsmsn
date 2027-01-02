@@ -9,6 +9,7 @@
 
 [![开源协议 MIT](https://img.shields.io/github/license/xpsmsn/xpsmsn?label=%E5%BC%80%E6%BA%90%E5%8D%8F%E8%AE%AE)](https://github.com/xpsmsn/xpsmsn/blob/main/LICENSE)
 ![应用市场上架](https://img.shields.io/badge/华为应用市场-已上架-1E5A63?logo=harmonyos&logoColor=white)
+
 <sub>协议归属：design-iron-rules / phone-hero / sizhengzhihui 为 MIT；awesome-college-student 为「内容 CC BY-NC-SA 4.0 ＋ 代码 MIT」双许可；gongwen-yizhibi 为「写作引擎 PolyForm Noncommercial 1.0.0 ＋ 排版引擎 MIT」合并许可；zuel-student-workstation 的 LICENSE 为 Apache-2.0 全文（GitHub 侧栏未自动识别）；campus-law-advisor 与本主页仓库为 MIT。</sub>
 
 </div>
